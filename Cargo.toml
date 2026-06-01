@@ -1,0 +1,16 @@
+[package]
+name = "lau-spectral-agent"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/SuperInstance/lau-spectral-agent"
+description = "Unified spectral agent — belief updates in frequency domain, conservation-aware, GPU-dispatchable"
+
+[dependencies]
+nalgebra = "0.33"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+num-complex = { version = "0.4", features = ["serde"] }
+
+[dev-dependencies]
+approx = "0.5"
